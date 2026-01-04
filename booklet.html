@@ -22,11 +22,13 @@
             line-height: 1.6;
             color: #333;
             
-            /* Pengaturan Background Image */
-            background-image: url('image_0.png'); /* Pastikan file gambar ada di folder yang sama */
-            background-size: cover;
-            background-position: center center;
-            background-attachment: fixed; /* Agar background tetap saat discroll */
+            /* PENGATURAN BACKGROUND SESUAI FILE ANDA */
+            background-image: url('Grand opening.jpg'); 
+            background-size: cover;       /* Gambar memenuhi layar */
+            background-position: center;  /* Gambar di tengah */
+            background-attachment: fixed; /* Background tetap diam saat discroll */
+            background-repeat: no-repeat;
+            
             min-height: 100vh;
             padding: 20px;
         }
@@ -40,38 +42,50 @@
         /* Judul Utama Halaman */
         .main-title {
             text-align: center;
-            color: #0d7014;
-            text-shadow: 2px 2px 4px rgba(210, 195, 195, 0.812);
+            color: #ffffff; /* Warna putih agar kontras dengan langit biru */
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.6); /* Bayangan agar terbaca jelas */
             margin-bottom: 30px;
-            font-size: 2.5rem;
+            font-size: 2.8rem;
             font-weight: 700;
             padding-top: 20px;
+            line-height: 1.2;
         }
 
         /* Desain "Kartu" atau Halaman Booklet */
         .booklet-page {
-            /* Latar belakang putih semi-transparan agar teks terbaca */
-            background-color: rgba(255, 255, 255, 0.92);
+            /* Latar belakang putih semi-transparan (95%) agar teks mudah dibaca */
+            background-color: rgba(255, 255, 255, 0.95);
             padding: 40px;
             margin-bottom: 30px;
             border-radius: 15px;
-            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
         }
 
         /* Tipografi Headings */
         h2 {
-            color: #2c5e2e; /* Warna hijau tua menyesuaikan tema alam */
-            border-bottom: 2px solid #2c5e2e;
+            color: #2e7d32; /* Hijau menyesuaikan tema alam gambar */
+            border-bottom: 3px solid #81c784;
             padding-bottom: 10px;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
             font-size: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
 
         h3 {
-            color: #387c3b;
-            margin-top: 25px;
+            color: #388e3c;
+            margin-top: 30px;
             margin-bottom: 15px;
             font-size: 1.4rem;
+            font-weight: 600;
+        }
+        
+        h4 {
+            color: #43a047;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
         }
 
         /* Tipografi Paragraf dan List */
@@ -88,18 +102,39 @@
             margin-bottom: 8px;
         }
 
-        /* Highlight untuk tenggat waktu atau link */
+        /* Highlight untuk tenggat waktu atau hal penting */
         .highlight {
+            background-color: #fff3e0;
+            padding: 2px 5px;
+            border-radius: 4px;
             font-weight: 600;
-            color: #d35400;
+            color: #e65100;
+            border: 1px solid #ffe0b2;
         }
         
-        .link-text {
-             color: #0056b3;
-             text-decoration: underline;
+        /* Gaya untuk Link */
+        a {
+             color: #1565c0;
+             text-decoration: none;
+             font-weight: 600;
+             transition: color 0.3s;
+        }
+        
+        a:hover {
+            color: #0d47a1;
+            text-decoration: underline;
         }
 
-        /* Responsif untuk layar kecil (HP) */
+        /* Footer */
+        .footer {
+            text-align: center;
+            color: #fff;
+            font-size: 0.9rem;
+            padding: 20px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        /* Responsif untuk layar HP */
         @media (max-width: 600px) {
             .main-title {
                 font-size: 1.8rem;
@@ -109,6 +144,9 @@
             }
             h2 {
                 font-size: 1.5rem;
+            }
+            body {
+                padding: 10px;
             }
         }
     </style>
@@ -123,31 +161,23 @@
 
         <h3>KETENTUAN UMUM</h3>
         <ul>
-            <li>Lomba ini merupakan lomba esai kreatif individu dengan tema <strong>“World Expo 2026: The Grand Olympics of Mind, Art, and Strength”</strong>.</li>
-            <li>Setiap angkatan diperbolehkan mengirimkan satu atau lebih peserta untuk mengikuti lomba ini.</li>
-            <li>Peserta mendaftar dan berpartisipasi secara individu, tidak diperkenankan membentuk tim.</li>
-            <li>Peserta diperbolehkan melakukan perubahan data diri selama masa pendaftaran berlangsung. Setelah ditutup, data bersifat final.</li>
-            <li>Peserta wajib berasal dari salah satu program studi di Departemen Matematika FMIPA UI.</li>
-            <li>Setiap peserta hanya diperkenankan mengumpulkan satu karya esai kreatif.</li>
+            [cite_start]<li><strong>Tema:</strong> “World Expo 2026: The Grand Olympics of Mind, Art, and Strength”[cite: 5].</li>
+            [cite_start]<li><strong>Sifat:</strong> Individu (tidak boleh tim)[cite: 7].</li>
+            [cite_start]<li><strong>Syarat Peserta:</strong> Mahasiswa aktif Departemen Matematika FMIPA UI[cite: 10].</li>
+            [cite_start]<li>Hanya diperbolehkan mengirimkan satu karya[cite: 11].</li>
         </ul>
 
-        <h3>TOPIK DAN TEMA</h3>
-        <p>Topik besar esai adalah <strong>“Peran Kecerdasan Buatan dalam Membentuk Masa Depan Peradaban Global”</strong>. Esai diharapkan mampu merefleksikan keterkaitan kecerdasan buatan dengan aspek intelektual (mind), kreativitas dan budaya (art), serta ketangguhan dan kekuatan manusia (strength).</p>
-        <p>Penilaian didasarkan pada orisinalitas gagasan, kedalaman analisis, kreativitas penyampaian, dan kesesuaian dengan tema.</p>
+        <h3>TOPIK KHUSUS</h3>
+        [cite_start]<p><strong>“Peran Kecerdasan Buatan dalam Membentuk Masa Depan Peradaban Global”</strong>[cite: 12].</p>
+        [cite_start]<p>Esai harus merefleksikan hubungan AI dengan <em>Mind</em> (Intelektual), <em>Art</em> (Kreativitas), dan <em>Strength</em> (Ketangguhan)[cite: 13].</p>
 
-        <h3>TEKNIS PENULISAN DAN PENGUMPULAN</h3>
+        <h3>TEKNIS PENULISAN & PENGUMPULAN</h3>
         <ul>
-            <li>Bahasa Indonesia yang baik dan benar (PUEBI).</li>
-            <li>Orisinil, belum pernah dipublikasikan atau menang lomba lain.</li>
-            <li>Panjang: 1.500–2.000 kata (termasuk cover, isi, daftar referensi).</li>
-            <li>Format: Kertas A4, Spasi 1.5, Font Times New Roman ukuran 12.</li>
-            <li>Margin: Kiri 4 cm, Kanan 3 cm, Atas 3 cm, Bawah 3 cm.</li>
-            <li>Wajib mencantumkan Cover (Nama, Prodi/Angkatan, Tema Besar, Topik Esai, Judul Esai).</li>
-            <li>Wajib mencantumkan daftar referensi yang kredibel di halaman terakhir.</li>
-            <li>Nomor halaman di sudut kanan bawah.</li>
-            <li>Pengumpulan: File PDF melalui <span class="link-text">https://bit.ly/SubmisiEsaiKreatifMathLeague2026</span>.</li>
-            <li>Batas waktu: <span class="highlight">Jumat, 23 Januari 2026 pukul 23.59 WIB.</span></li>
-            <li>Format nama file: <code>EsaiKreatif_MathLeague2026_Angkatan_NamaLengkap.pdf</code></li>
+            [cite_start]<li><strong>Format:</strong> A4, Times New Roman 12, Spasi 1.5, Margin (4-3-3-3 cm)[cite: 20, 21, 22, 23, 24].</li>
+            [cite_start]<li><strong>Panjang:</strong> 1.500–2.000 kata[cite: 18].</li>
+            [cite_start]<li><strong>Nama File:</strong> <code>EsaiKreatif_MathLeague2026_Angkatan_NamaLengkap.pdf</code>[cite: 43].</li>
+            [cite_start]<li><strong>Link Submisi:</strong> <a href="https://bit.ly/SubmisiEsaiKreatifMathLeague2026" target="_blank">bit.ly/SubmisiEsaiKreatifMathLeague2026</a>[cite: 42].</li>
+            [cite_start]<li><strong>Batas Waktu:</strong> <span class="highlight">Jumat, 23 Januari 2026 pukul 23.59 WIB</span>[cite: 42].</li>
         </ul>
     </div>
 
@@ -155,96 +185,68 @@
         <h2>POSTER ILMIAH</h2>
 
         <h3>TEMA</h3>
-        <p><strong>"Simple Math, World Changing Results"</strong></p>
-        <p>Isi utama membahas bagaimana suatu konsep sederhana dalam matematika dapat mengubah cara dunia bekerja. Fokus pada perbandingan sistem/kehidupan global dengan dan tanpa adanya konsep tersebut.</p>
+        [cite_start]<p><strong>“Simple Math, World Changing Results”</strong>[cite: 46].<br>
+        [cite_start]Membahas konsep matematika sederhana yang mengubah cara dunia bekerja[cite: 48].</p>
 
-        <h3>KETENTUAN UMUM</h3>
+        <h3>KETENTUAN DESAIN</h3>
         <ul>
-            <li>Perwakilan angkatan: Minimal 1 orang, Maksimal 3 orang per angkatan (Setiap orang hanya 1 poster).</li>
-            <li>Karya wajib orisinal (belum pernah dipublikasikan/menang lomba). Plagiarisme akan didiskualifikasi.</li>
-            <li>Dilarang mengandung unsur SARA, pornografi, provokasi, kekerasan, atau politik.</li>
-            <li>Wajib disertai deskripsi (narasi) minimal 100 kata dan maksimal 300 kata.</li>
+            [cite_start]<li><strong>Ukuran:</strong> 3508 × 4961 pixels (Format Portrait/A3)[cite: 61, 63].</li>
+            [cite_start]<li><strong>Software:</strong> Bebas (Corel Draw, Photoshop, dll)[cite: 60].</li>
+            [cite_start]<li><strong>Isi:</strong> Wajib menyertakan narasi deskripsi (100-300 kata) dan daftar pustaka di bagian bawah poster[cite: 58, 65].</li>
+            [cite_start]<li>Wajib orisinal dan bebas SARA/Politik[cite: 54, 57].</li>
         </ul>
 
-        <h3>FORMAT POSTER</h3>
+        <h3>LINIMASA & PENGUMPULAN</h3>
+        
+        <h4>1. Seleksi Berkas</h4>
         <ul>
-            <li>Digital (Corel Draw, Photoshop, Illustrator, dll).</li>
-            <li>Ukuran: 3508 × 4961 pixels (Setara A3, 150 ppi). Ukuran yang salah akan dikembalikan untuk revisi (24 jam).</li>
-            <li>Format: Portrait.</li>
-            <li>Daftar pustaka diletakkan di bagian bawah poster (Wajib ada referensi untuk data/gambar).</li>
+            [cite_start]<li>Upload 2 file (Poster JPG/PNG & Narasi PDF) ke: <a href="https://bit.ly/SubmisiPosterIlmiahMathLeague2026" target="_blank">bit.ly/SubmisiPosterIlmiahMathLeague2026</a>[cite: 75, 81].</li>
+            [cite_start]<li>Batas Waktu: <span class="highlight">Rabu, 21 Januari 2026 pukul 23:59 WIB</span>[cite: 76].</li>
+            [cite_start]<li>Keterlambatan > 6 jam = Diskualifikasi[cite: 80].</li>
         </ul>
 
-        <h3>MEKANISME PERLOMBAAN</h3>
-        <p>Terdiri dari 3 tahap: Seleksi Berkas, Voting Online, dan Presentasi.</p>
-
-        <h4>1. Tahap Seleksi Berkas</h4>
+        <h4>2. Voting Online (Juara Favorit)</h4>
         <ul>
-            <li>Upload ke: <span class="link-text">https://bit.ly/SubmisiPosterIlmiahMathLeague2026</span></li>
-            <li>Batas submisi: <span class="highlight">Rabu, 21 Januari 2026 pukul 23:59 WIB.</span></li>
-            <li>Wajib konfirmasi ke LO setelah pengumpulan.</li>
-            <li>Keterlambatan: Pengurangan 5 poin/jam. Terlambat > 6 jam = Diskualifikasi.</li>
-            <li>File yang dikirim (2 buah):
-                <ol>
-                    <li>File poster (JPG/JPEG/PNG) nama: <code>Berkas_Poster_Angkatan_Nama Lengkap</code></li>
-                    <li>File narasi (PDF, max 500 kata) nama: <code>Berkas_Narasi_Angkatan_Nama Lengkap</code></li>
-                </ol>
-            </li>
-            <li>4 peserta terbaik lanjut ke tahap presentasi.</li>
+            [cite_start]<li>Dilaksanakan di Instagram Math League mulai <strong>27 Januari 2026</strong> selama 7 hari[cite: 90, 92].</li>
+            [cite_start]<li>Penentuan berdasarkan jumlah <em>likes</em> terbanyak[cite: 94].</li>
         </ul>
 
-        <h4>2. Tahap Online Voting (Juara Favorit)</h4>
+        <h4>3. Tahap Presentasi (Top 4)</h4>
         <ul>
-            <li>Dilakukan di Instagram Math League 2026.</li>
-            <li>Unggah poster: Selasa, 27 Januari 2026 pukul 12.00 WIB (Identitas disembunyikan).</li>
-            <li>Periode voting: 7 hari sejak diunggah.</li>
-            <li>Juara favorit berdasarkan likes terbanyak (tidak mempengaruhi penilaian juara utama).</li>
-        </ul>
-
-        <h4>3. Tahap Presentasi</h4>
-        <ul>
-            <li>Peserta lolos wajib mengirim file presentasi (PDF dari PPT) ke link Google Forms (TBA).</li>
-            <li>Batas pengumpulan file presentasi: <span class="highlight">Senin, 26 Januari 2026 pukul 23.59 WIB.</span></li>
-            <li>Nama file: <code>Presentasi_Poster_Angkatan_Nama Lengkap</code>.</li>
-            <li>Keterlambatan file: -5 poin/jam. Terlambat > 6 jam tidak boleh presentasi.</li>
-            <li>Durasi: 10 menit pemaparan + 10 menit tanya jawab.</li>
-            <li>Wajib mengenakan jaket almamater (jakun).</li>
+            [cite_start]<li>Batas pengumpulan PPT (format PDF): <span class="highlight">Senin, 26 Januari 2026 pukul 23.59 WIB</span>[cite: 97].</li>
+            [cite_start]<li>Wajib mengenakan jaket almamater (jakun) saat presentasi[cite: 111].</li>
         </ul>
     </div>
 
     <div class="booklet-page">
         <h2>PROGRAM KREATIVITAS MAHASISWA (PKM)</h2>
 
-        <h3>A. KETENTUAN UMUM</h3>
+        <h3>KETENTUAN TIM</h3>
         <ul>
-            <li>Setiap angkatan wajib mengirimkan minimal 3 tim PKM pada cabang berbeda.</li>
-            <li>Satu tim terdiri atas 3–5 mahasiswa satu angkatan (boleh beda program studi di Dept. Matematika).</li>
-            <li>Setiap tim hanya mengajukan satu judul. Anggota hanya boleh jadi ketua di satu cabang.</li>
-            <li>Karya harus orisinal, belum pernah dipublikasikan, belum pernah juara di tingkat setara/lebih tinggi (OIM, PIMNAS, dll), dan belum pernah didanai pemerintah.</li>
-            <li>Lomba terdiri dari 2 tahap: Seleksi Berkas (Proposal) dan Presentasi.</li>
-            <li>Seluruh pemenang wajib lanjut ke PIMNAS jika dinilai berpotensi oleh juri.</li>
+            [cite_start]<li>1 Tim terdiri dari 3–5 mahasiswa satu angkatan (boleh lintas prodi di Dept. Matematika)[cite: 118, 122].</li>
+            [cite_start]<li>Setiap angkatan wajib mengirim minimal 3 tim[cite: 117].</li>
+            [cite_start]<li>Karya harus orisinal dan belum pernah juara di level setara (OIM, PIMNAS)[cite: 125].</li>
         </ul>
 
-        <h3>B. TAHAP SELEKSI BERKAS (PROPOSAL)</h3>
+        <h3>TAHAP SELEKSI PROPOSAL</h3>
         <ul>
-            <li>Mencantumkan nama lengkap dan NPM seluruh anggota.</li>
-            <li>Maksimal 10 halaman (Pendahuluan s.d. Daftar Pustaka).</li>
-            <li>Sistematika sesuai Pedoman PKM Math League 2026. Cover mencantumkan lambang UI.</li>
-            <li>Format nama file: <code>Berkas_Cabang PKM_Tahun Angkatan_Nama Lengkap Ketua</code>.</li>
-            <li>Keterlambatan: -5 poin/jam. Lebih dari 6 jam = Gugur.</li>
-            <li>Juri memilih maksimal 4 tim terbaik per cabang untuk lanjut ke presentasi.</li>
+            [cite_start]<li><strong>Maksimal:</strong> 10 Halaman (Pendahuluan s.d. Daftar Pustaka)[cite: 138].</li>
+            [cite_start]<li><strong>Format Nama File:</strong> <code>Berkas_Cabang PKM_Tahun Angkatan_Nama Lengkap Ketua</code>[cite: 144].</li>
+            <li>Sanksi keterlambatan: -5 poin/jam. [cite_start]Lebih dari 6 jam = Gugur[cite: 146, 147].</li>
+            [cite_start]<li>Juri akan memilih 4 tim terbaik per cabang untuk presentasi[cite: 148].</li>
         </ul>
 
-        <h3>C. TAHAP PRESENTASI</h3>
+        <h3>TAHAP PRESENTASI</h3>
         <ul>
-            <li>Tim lolos wajib mengumpulkan berkas presentasi (PDF) sesuai tenggat waktu. Ketua wajib konfirmasi ke LO.</li>
-            <li>Minimal 2 anggota tim wajib hadir. Wajib mengenakan jaket almamater.</li>
-            <li>Keterlambatan pengumpulan file: -5 poin/jam. Lebih dari 10 jam = Diskualifikasi.</li>
-            <li>Peserta terlambat hadir tanpa alasan yang diterima = Nilai 0. Terlambat dengan alasan diterima = Pengurangan nilai 10%.</li>
-            <li>Waktu: 10 menit pemaparan + 10 menit tanya jawab.</li>
+            [cite_start]<li>Wajib konfirmasi ke LO dan mengumpulkan file presentasi (PDF)[cite: 151, 153].</li>
+            [cite_start]<li>Minimal 2 anggota tim wajib hadir presentasi[cite: 154].</li>
+            [cite_start]<li>Durasi: 10 menit pemaparan + 10 menit tanya jawab[cite: 162].</li>
         </ul>
     </div>
     
-    <p style="text-align: center; color: white; font-size: 0.9rem; margin-top: 20px;">&copy; Math League 2026 Committee</p>
+    <div class="footer">
+        &copy; Math League 2026 Committee
+    </div>
 
 </div>
 
